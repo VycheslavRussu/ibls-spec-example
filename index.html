@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Главная | IBLS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/cross-sell.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <a class="logo" href="#/" aria-label="На главную">
+          <span class="logo-school">МШСО</span>
+          <img class="logo-ibls" src="assets/icons/logo-ibls.svg" alt="IBLS" />
+        </a>
+
+        <div class="header-profile">
+          <div class="avatar" aria-hidden="true">А</div>
+          <div class="profile-text">
+            <div class="profile-name">Родитель Алекса</div>
+            <div class="profile-grade">Алекс · 9 класс · заочное обучение</div>
+          </div>
+        </div>
+
+        <div class="header-nav" aria-hidden="true">
+          <span class="header-icon" aria-label="Календарь">
+            <img src="assets/icons/header-calendar.svg" alt="" />
+          </span>
+          <span class="header-icon header-logout" aria-label="Выйти">
+            <img src="assets/icons/logout.svg" alt="" />
+          </span>
+        </div>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="sidebar"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+
+      <div class="layout">
+        <aside class="sidebar" id="sidebar">
+          <nav class="sidebar-nav" aria-label="Основное меню">
+            <a class="sidebar-link" href="#/" data-nav="home">
+              <span class="sidebar-icon icon-home" aria-hidden="true"></span>
+              Главная
+            </a>
+            <span class="sidebar-link">
+              <span class="sidebar-icon icon-subjects" aria-hidden="true"></span>
+              Учёба
+            </span>
+            <span class="sidebar-link">
+              <span class="sidebar-icon icon-plus" aria-hidden="true"></span>
+              IBLS+
+            </span>
+            <span class="sidebar-link">
+              <span class="sidebar-icon icon-calendar" aria-hidden="true"></span>
+              Календарь
+            </span>
+            <span class="sidebar-link">
+              <span class="sidebar-icon icon-academy" aria-hidden="true"></span>
+              Академия IBLS
+              <img class="sidebar-external" src="assets/icons/external.svg" alt="" />
+            </span>
+            <span class="sidebar-link">
+              <span class="sidebar-icon icon-help" aria-hidden="true"></span>
+              Информация и поддержка
+            </span>
+          </nav>
+        </aside>
+
+        <main class="content" id="app"></main>
+      </div>
+
+      <footer class="footer">
+        <div class="footer-main">
+          <div>
+            <ul class="footer-links">
+              <li><span>Сайт школы</span></li>
+              <li><span>Пользовательское соглашение</span></li>
+              <li><span>Памятка информационной безопасности</span></li>
+            </ul>
+            <p>© IBLS — Интеллектуальные технологии в образовании</p>
+            <p class="footer-id">id 100001</p>
+          </div>
+          <div class="footer-social">
+            <span aria-label="ВКонтакте">
+              <img src="assets/icons/vk.svg" alt="" />
+            </span>
+            <span aria-label="Одноклассники">
+              <img src="assets/icons/ok.svg" alt="" />
+            </span>
+            <span aria-label="Telegram">
+              <img src="assets/icons/tg.svg" alt="" />
+            </span>
+            <span aria-label="YouTube">
+              <img src="assets/icons/yt.svg" alt="" />
+            </span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/cross-sell.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
