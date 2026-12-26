@@ -1,5 +1,4 @@
 const CrossSell = (() => {
-  const isParent = new URLSearchParams(location.search).get("role") === "parent";
   const offers = [
     {
       subject: "Математика", topic: "алгебре и геометрии", symbol: "ƒ(x)", price: 15340, lessons: 5,
@@ -33,9 +32,6 @@ const CrossSell = (() => {
   }
 
   function mount() {
-    if (!isParent) return;
-    document.querySelector(".profile-name").textContent = "Родитель Алекса";
-    document.querySelector(".profile-grade").textContent = "Алекс · 9 класс · заочное обучение";
     const main = document.querySelector(".home-main");
     if (!main) return;
     const section = document.createElement("section");
